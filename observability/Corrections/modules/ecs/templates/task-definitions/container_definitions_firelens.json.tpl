@@ -49,16 +49,6 @@ Variable optionnelle (rendue par le module, jamais lue directement par ce templa
         readOnly      = try(mp.read_only, false)
       }
     ])},
-    "dependsOn": [
-      {
-        "containerName": "log-router",
-        "condition": "START"
-      },
-      {
-        "containerName": "grafana-alloy",
-        "condition": "START"
-      }
-    ],
     "logConfiguration": {
       "logDriver": "awsfirelens",
       "options": {
